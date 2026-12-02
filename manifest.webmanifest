@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "HP Monitor",
+  "short_name": "HP Monitor",
+  "description": "Монитор домашнего HP",
+  "lang": "ru",
+  "start_url": "./#overview",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eeedf5",
+  "theme_color": "#eeedf5",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
